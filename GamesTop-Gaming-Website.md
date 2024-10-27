@@ -1,5 +1,3 @@
-GamesTop Gaming Website
-
 Overview
 GamesTop is an engaging gaming website designed to bring together gaming news, interactive content, and community engagement. The site provides a central hub where users can explore popular games, stay updated on the latest releases, test their knowledge through trivia, and participate in exclusive events and giveaways. Built using HTML, CSS, and JavaScript, the site focuses on creating an immersive user experience tailored for gaming enthusiasts.
 
